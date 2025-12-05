@@ -8,9 +8,16 @@
 <div class="form-container">
     <h3 class="text-center mb-3">Login</h3>
 
+    <!-- Success Message -->
+<% if (success && success.length > 0) { %>
+  <div class="alert alert-success">
+    <%= success %>
+  </div>
+<% } %>
+
     <!-- flash message -->
-    <% if (messages.error) { %>
-        <div class="alert alert-danger"><%= messages.error %></div>
+    <% if (error && error.length > 0) { %>
+        <div class="alert alert-danger"><%= error %></div>
     <% } %>
 
     <form action="/login" method="POST">
