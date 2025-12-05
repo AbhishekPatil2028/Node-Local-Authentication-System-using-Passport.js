@@ -1,5 +1,4 @@
 const mongoose = require('mongoose');
-console.log("hi2")
 const connectDB = async ()=>{
 
     await mongoose.connect(process.env.MONGOOSE_URL)
